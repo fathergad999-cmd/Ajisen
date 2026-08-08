@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajisen Ramen Mongolia | Ажисэн Рамен</title>
+    <meta name="description" content="Ajisen Ramen Mongolia — Жинхэнэ Япон Тонкоцү Рамен. Манай онцлох цэс, салбарууд болон ажлын цаг.">
+    <!-- Performance hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <!-- Favicon (Browser tab icon) -->
+    <link rel="icon" type="image/png" href="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=64&h=64&fit=crop">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Navigation -->
+    <header>
+        <nav role="navigation" aria-label="Primary">
+            <a href="#" class="logo">AJISEN <span>RAMEN</span></a>
+
+            <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle menu">
+                <!-- simple accessible hamburger -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+                    <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                </svg>
+            </button>
+
+            <ul id="primary-navigation" class="nav-links" data-visible="false">
+                <li><a href="#home">Нүүр</a></li>
+                <li><a href="#menu">Цэс</a></li>
+                <li><a href="#locations">Салбарууд</a></li>
+            </ul>
+            <a href="#menu" class="btn-primary">Захиалах</a>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Жинхэнэ Япон Тонкоцү Рамен</h1>
+                <p>1968 оноос хойш уламжлагдан ирсэн Күмамото стилийн шилдэг амтыг Монголд</p>
+                <a href="#menu" class="btn-primary hero-cta">Хоолны цэс үзэх</a>
+            </div>
+        </section>
+
+        <!-- Menu -->
+        <section id="menu">
+            <h2 class="section-title">Онцлох <span>Цэс</span></h2>
+            <div class="menu-grid">
+                <article class="menu-card" aria-labelledby="menu1-title">
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80" alt="Ажисэн нэрийн рамен таваг" loading="lazy" width="600" height="420">
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <span id="menu1-title" class="menu-title">Ажисэн Нэрийн Рамен</span>
+                            <span class="price">28,000₮</span>
+                        </div>
+                        <p class="menu-desc">Өтгөн тонкоцү шөл, зөөлөн чашу гахайн мах, чанасан өндөг, ногоон сонгино.</p>
+                    </div>
+                </article>
+
+                <article class="menu-card" aria-labelledby="menu2-title">
+                    <img src="https://images.unsplash.com/photo-1617093727343-374698b1b08d?auto=format&fit=crop&w=600&q=80" alt="Халуун ногоотой рамен" loading="lazy" width="600" height="420">
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <span id="menu2-title" class="menu-title">Халуун ногоотой Рамен</span>
+                            <span class="price">29,500₮</span>
+                        </div>
+                        <p class="menu-desc">Тунайтал чинжүү болон тусгай сүмсээр амталсан фирмийн рамен.</p>
+                    </div>
+                </article>
+
+                <article class="menu-card" aria-labelledby="menu3-title">
+                    <img src="https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=600&q=80" alt="Карааге рамен" loading="lazy" width="600" height="420">
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <span id="menu3-title" class="menu-title">Карааге Рамен</span>
+                            <span class="price">27,000₮</span>
+                        </div>
+                        <p class="menu-desc">Шаржигнасан япон стилийн карааге тахианы махтай тонкоцү рамен.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Locations -->
+        <section id="locations">
+            <h2 class="section-title">Манай <span>Салбарууд</span></h2>
+            <div class="location-grid">
+                <div class="location-card">
+                    <h3>Төв салбар</h3>
+                    <p>📍 Сүхбаатар дүүрэг, Энхтайваны өргөн чөлөө</p>
+                    <p>⏰ Даваа - Ням: 11:00 - 22:00</p>
+                    <p>📞 +976 7700-0000</p>
+                </div>
+                <div class="location-card">
+                    <h3>Зайсан салбар</h3>
+                    <p>📍 Хан-Уул дүүрэг, Зайсан гудамж</p>
+                    <p>⏰ Даваа - Ням: 11:00 - 23:00</p>
+                    <p>📞 +976 7700-1111</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Ajisen Ramen Mongolia. Бүх эрх хуулиар хамгаалагдсан.</p>
+    </footer>
+
+    <script src="/script.js"></script>
+</body>
+</html>
